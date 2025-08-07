@@ -24,7 +24,7 @@ Este projeto faz o download das últimas edições das revistas INPI em formato 
 
 1. Clone este repositório:
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/MiqueiasBrandaoDev/inpi-downloader.git
 cd inpi-downloader
 ```
 
